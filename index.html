@@ -80,7 +80,7 @@
                     <div class="absolute left-0 top-full hidden group-hover:block w-48 bg-brand-900 border border-slate-800 rounded-lg shadow-xl py-2 z-50">
                         <a href="#portfolio" onclick="filterGallery('all')" class="block px-4 py-2 text-xs text-slate-300 hover:bg-slate-800 hover:text-brand-accent">All Works</a>
                         <a href="#portfolio" onclick="filterGallery('italy')" class="block px-4 py-2 text-xs text-slate-300 hover:bg-slate-800 hover:text-brand-accent">Italy</a>
-                        <a href="#portfolio" onclick="filterGallery('germany')" class="block px-4 py-2 text-xs text-slate-300 hover:bg-slate-800 hover:text-brand-accent">Germany/Frace</a>
+                        <a href="#portfolio" onclick="filterGallery('germany')" class="block px-4 py-2 text-xs text-slate-300 hover:bg-slate-800 hover:text-brand-accent">Germany/France</a>
                         <a href="#portfolio" onclick="filterGallery('japan')" class="block px-4 py-2 text-xs text-slate-300 hover:bg-slate-800 hover:text-brand-accent">Japan</a>
                         <a href="#portfolio" onclick="filterGallery('england')" class="block px-4 py-2 text-xs text-slate-300 hover:bg-slate-800 hover:text-brand-accent">England</a>
                     </div>
@@ -90,6 +90,7 @@
                 <a href="#impressionistic" class="text-slate-300 hover:text-brand-accent transition">Impressionistic</a>
                 <a href="#favorites" class="text-slate-300 hover:text-brand-accent transition">Favorites</a>
                 <a href="#contact" class="text-slate-300 hover:text-brand-accent transition">Contact</a>
+                <a href="#about" class="text-slate-300 hover:text-brand-accent transition">About</a>
             </nav>
 
             <!-- 右側社群與搜尋 -->
@@ -139,11 +140,11 @@
                 </p>
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
                 <a href="#portfolio" class="px-8 py-3.5 bg-brand-accent hover:bg-amber-400 text-slate-950 font-semibold rounded-md shadow-lg transition duration-200">
-                    Collection/Portfolio
+                    Photo Gallery
                 </a>
-                <a href="#about" class="px-8 py-3.5 bg-slate-900/80 hover:bg-slate-800 text-white font-medium rounded-md border border-slate-700 backdrop-blur-sm transition duration-200">
-                    About Me
-                </a>
+           <!-- <a href="#about" class="px-8 py-3.5 bg-slate-900/80 hover:bg-slate-800 text-white font-medium rounded-md border border-slate-700 backdrop-blur-sm transition duration-200">
+                    About
+                </a> -->
             </div>
         </div>
 
@@ -153,83 +154,28 @@
         </a>
     </section>
 
-<!-- ====================================================comment out this block
-    <!-- 攝影師簡介區塊 About Section --
-    <section id="about" class="py-20 bg-brand-950 border-b border-slate-900">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <!-- 攝影師肖像照片 --
-                <div class="lg:col-span-5 relative">
-                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-800">
-                        <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?q=80&w=1000&auto=format&fit=crop" 
-                             alt="my name here" 
-                             class="w-full h-[450px] object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-6">
-                            <div>
-                                <h3 class="text-xl font-serif text-white font-semibold">Daniel Long</h3>
-                                <p class="text-xs text-brand-accent">Nature Photographer & Guide</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- 裝飾方塊 --
-                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-brand-accent/10 rounded-2xl border border-brand-accent/20 -z-10 hidden sm:block"></div>
-                </div>
-
-                <!-- 簡介文字 --
-                <div class="lg:col-span-7 space-y-6">
-                    <div class="inline-flex items-center gap-2 text-brand-accent text-sm font-semibold tracking-wider uppercase">
-                        <span class="w-8 h-[2px] bg-brand-accent"></span> 關於 DRL Photography
-                    </div>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-100 leading-snug">
-                        尋找大自然的靜謐光影與壯麗瞬間
-                    </h2>
-                    <p class="text-slate-300 leading-relaxed font-light">
-                        多年來，我的腳步遍佈了英國高地、冰島極境以及歐洲的巍峨山脈。對我而言，攝影不僅僅是按下快門記錄景致，更是一場與大自然深度的對話。
-                    </p>
-                    <p class="text-slate-400 leading-relaxed font-light text-sm">
-                        每一幅作品的背後，都代表著在嚴寒晨曦中的等待、在陡峭山嶺間的步行，以及對光影變幻的無比熱情。我希望能透過我的鏡頭，將這份震撼與平靜帶入您的空間。
-                    </p>
-                    
-                    <!-- 統計數據 --
-                    <div class="grid grid-cols-3 gap-6 pt-4 border-t border-slate-800">
-                        <div>
-                            <span class="block text-3xl font-serif font-bold text-white">15+</span>
-                            <span class="text-xs text-slate-400">年風景攝影經驗</span>
-                        </div>
-                        <div>
-                            <span class="block text-3xl font-serif font-bold text-white">40+</span>
-                            <span class="text-xs text-slate-400">舉辦攝影工作坊</span>
-                        </div>
-                        <div>
-                            <span class="block text-3xl font-serif font-bold text-white">100%</span>
-                            <span class="text-xs text-slate-400">原創實景拍攝</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-====================================================================== -->
-
     <!-- 作品集 Portfolio Section -->
     <section id="portfolio" class="py-24 bg-brand-900">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <!-- 區塊標題與說明 -->
             <div class="text-center max-w-3xl mx-auto mb-12">
-                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white mb-4">Landscape Portfolio</h2>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white mb-4">Gallery</h2>
                 <p class="text-slate-400 text-sm sm:text-base font-light">
                     You can navigate to the photos you wish to view by selecting from the categories below. Click on any photo to open an enlarged, high-resolution view.
                 </p>
             </div>
 
-            <!-- 分類篩選按鈕列 =======================================================
+            <!-- 分類篩選按鈕列 ======================================================= -->
             <div class="flex flex-wrap justify-center gap-2 sm:gap-4 mb-12">
-                <button onclick="filterGallery('all')" class="filter-btn active px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-brand-accent text-slate-950 shadow-md">All</button>
+                <button onclick="filterGallery('all')" class="filter-btn active px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-brand-accent text-slate-950 shadow-md">All Landscape</button>
                 <button onclick="filterGallery('italy')" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-slate-800 text-slate-300 hover:bg-slate-700">Italy</button>
-                <button onclick="filterGallery('germany')" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-slate-800 text-slate-300 hover:bg-slate-700">Germany/Frace</button>
+                <button onclick="filterGallery('germany')" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-slate-800 text-slate-300 hover:bg-slate-700">Germany/France</button>
                 <button onclick="filterGallery('japan')" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-slate-800 text-slate-300 hover:bg-slate-700">Japan</button>
                 <button onclick="filterGallery('england')" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-slate-800 text-slate-300 hover:bg-slate-700">England</button>
-            </div> ======================================================= -->
+                <button onclick="filterGallery('monochrome')" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-slate-800 text-slate-300 hover:bg-slate-700">Monochrome</button>
+                <button onclick="filterGallery('impressionistic')" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-slate-800 text-slate-300 hover:bg-slate-700">Impressionistic</button>
+                <button onclick="filterGallery('favorites')" class="filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-medium transition bg-slate-800 text-slate-300 hover:bg-slate-700">My Favorites</button>
+            </div> <!-- ======================================================= -->
 
             <!-- 作品網格 (Photo Grid) -->
             <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
@@ -237,15 +183,13 @@
                 <div class="gallery-item group relative rounded-xl overflow-hidden bg-brand-950 border border-slate-800 shadow-xl cursor-pointer" 
                      data-category="italy"
                      onclick="openLightbox(0)">
-                    <div class="aspect-w-4 aspect-h-3 overflow-hidden h-72">
-                        <img src="https://sklphoto.github.io/collection/images/DLM1088D.jpg?q=80&w=1200&auto=format&fit=crop" 
+                     <div class="aspect-w-4 aspect-h-3 overflow-hidden h-72">
+                        <img src="https://sklphoto.github.io/collection/images/italy/DLM1088D.jpg?q=80&w=1200&auto=format&fit=crop" 
                              alt="Scala Contarini del Bovolo" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
                     </div>
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end">
                         <span class="text-xs text-brand-accent font-semibold tracking-widest">Venezia</span>
-                   <!-- <h3 class="text-xl font-serif font-bold text-white mt-1">Venezia</h3> -->
-                   <!-- <p class="text-xs text-slate-300 mt-2 line-clamp-1"><i class="fa-solid fa-camera mr-1 text-slate-400"></i> Canon EOS R5 | 24mm | f/11 | 1/4s | ISO 100</p> -->
                     </div>
                 </div>
 
@@ -254,14 +198,12 @@
                      data-category="italy"
                      onclick="openLightbox(1)">
                     <div class="aspect-w-4 aspect-h-3 overflow-hidden h-72">
-                        <img src="https://sklphoto.github.io/collection/images/DLM1095D.jpg?q=80&w=1200&auto=format&fit=crop" 
+                        <img src="https://sklphoto.github.io/collection/images/italy/DLM1095D.jpg?q=80&w=1200&auto=format&fit=crop" 
                              alt="Canal, Venezia" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
                     </div>
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end">
                         <span class="text-xs text-brand-accent font-semibold tracking-widest">Venezia</span>
-                   <!-- <h3 class="text-xl font-serif font-bold text-white mt-1">canal, Venezia</h3> -->
-                   <!-- <p class="text-xs text-slate-300 mt-2 line-clamp-1"><i class="fa-solid fa-camera mr-1 text-slate-400"></i> Sony A7R IV | 16mm | f/16 | 2.5s | ISO 50</p> -->
                     </div>
                 </div>
 
@@ -270,14 +212,12 @@
                      data-category="italy"
                      onclick="openLightbox(2)">
                     <div class="aspect-w-4 aspect-h-3 overflow-hidden h-72">
-                        <img src="https://sklphoto.github.io/collection/images/DLM1113D.jpg?q=80&w=1200&auto=format&fit=crop" 
+                        <img src="https://sklphoto.github.io/collection/images/italy/DLM1113D.jpg?q=80&w=1200&auto=format&fit=crop" 
                              alt="Canal, Venezia" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
                     </div>
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end">
                         <span class="text-xs text-brand-accent font-semibold tracking-widest">Venezia</span>
-                   <!-- <h3 class="text-xl font-serif font-bold text-white mt-1">canal, Venezia</h3> -->
-                   <!-- <p class="text-xs text-slate-300 mt-2 line-clamp-1"><i class="fa-solid fa-camera mr-1 text-slate-400"></i> Nikon Z9 | 14mm | f/2.8 | 6s | ISO 3200</p> -->
                     </div>
                 </div>
 
@@ -286,14 +226,12 @@
                      data-category="germany"
                      onclick="openLightbox(3)">
                     <div class="aspect-w-4 aspect-h-3 overflow-hidden h-72">
-                        <img src="https://sklphoto.github.io/collection/images/GER2102P.jpg?q=80&w=1200&auto=format&fit=crop" 
+                        <img src="https://sklphoto.github.io/collection/images/germany/GER2388.jpg?q=80&w=1200&auto=format&fit=crop" 
                              alt="Misty Forest" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
                     </div>
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end">
                         <span class="text-xs text-brand-accent font-semibold tracking-widest">Strasbourg</span>
-                        <!-- <h3 class="text-xl font-serif font-bold text-white mt-1">黑森林迷霧晨光</h3> -->
-                        <!-- <p class="text-xs text-slate-300 mt-2 line-clamp-1"><i class="fa-solid fa-camera mr-1 text-slate-400"></i> Canon EOS R5 | 70mm | f/8 | 1/15s | ISO 200</p> -->
                     </div>
                 </div>
 
@@ -302,14 +240,12 @@
                      data-category="germany"
                      onclick="openLightbox(4)">
                     <div class="aspect-w-4 aspect-h-3 overflow-hidden h-72">
-                        <img src="https://sklphoto.github.io/collection/images/GER2120.jpg?q=80&w=1200&auto=format&fit=crop" 
+                        <img src="https://sklphoto.github.io/collection/images/germany/GER2222.jpg?q=80&w=1200&auto=format&fit=crop" 
                              alt="Dolomites Range" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
                     </div>
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end">
                         <span class="text-xs text-brand-accent font-semibold tracking-widest">Strasbourg</span>
-                        <!-- <h3 class="text-xl font-serif font-bold text-white mt-1">多洛米蒂白雲石山脈</h3> -->
-                        <!-- <p class="text-xs text-slate-300 mt-2 line-clamp-1"><i class="fa-solid fa-camera mr-1 text-slate-400"></i> Fujifilm GFX 100S | 35mm | f/11 | 1/8s | ISO 100</p> -->
                     </div>
                 </div>
 
@@ -318,14 +254,12 @@
                      data-category="germany"
                      onclick="openLightbox(5)">
                     <div class="aspect-w-4 aspect-h-3 overflow-hidden h-72">
-                        <img src="https://sklphoto.github.io/collection/images/GER2129.jpg?q=80&w=1200&auto=format&fit=crop" 
+                        <img src="https://sklphoto.github.io/collection/images/germany/GER2237.jpg?q=80&w=1200&auto=format&fit=crop" 
                              alt="Alpine Lake Reflection" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
                     </div>
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end">
                         <span class="text-xs text-brand-accent font-semibold tracking-widest">Strasbourg</span>
-                        <!-- <h3 class="text-xl font-serif font-bold text-white mt-1">阿爾卑斯高山倒影湖</h3> -->
-                        <!-- <p class="text-xs text-slate-300 mt-2 line-clamp-1"><i class="fa-solid fa-camera mr-1 text-slate-400"></i> Sony A7R IV | 24mm | f/9 | 1/60s | ISO 100</p> -->
                     </div>
                 </div>
 <!--        </div>
@@ -336,20 +270,58 @@
                      data-category="germany"
                      onclick="openLightbox(6)">
                     <div class="aspect-w-4 aspect-h-3 overflow-hidden h-72">
-                        <img src="https://sklphoto.github.io/collection/images/GER2135P.jpg?q=80&w=1200&auto=format&fit=crop" 
+                        <img src="https://sklphoto.github.io/collection/images/germany/GER2242.jpg?q=80&w=1200&auto=format&fit=crop" 
                              alt="Alpine Lake Reflection" 
                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
                     </div>
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end">
                         <span class="text-xs text-brand-accent font-semibold tracking-widest">Strasbourg</span>
-                        <!-- <h3 class="text-xl font-serif font-bold text-white mt-1">阿爾卑斯高山倒影湖</h3> -->
-                        <!-- <p class="text-xs text-slate-300 mt-2 line-clamp-1"><i class="fa-solid fa-camera mr-1 text-slate-400"></i> Sony A7R IV | 24mm | f/9 | 1/60s | ISO 100</p> -->
                     </div>
                 </div>
+
+                <!-- 相片項目 5001 -->
+                <div class="gallery-item group relative rounded-xl overflow-hidden bg-brand-950 border border-slate-800 shadow-xl cursor-pointer" 
+                     data-category="impressionistic"
+                     onclick="openLightbox(5001)">
+                     <div class="aspect-w-4 aspect-h-3 overflow-hidden h-72">
+                        <img src="https://sklphoto.github.io/collection/images/impression/GER2152.jpg?q=80&w=1200&auto=format&fit=crop" 
+                             alt="Scala Contarini del Bovolo" 
+                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 flex flex-col justify-end">
+                        <span class="text-xs text-brand-accent font-semibold tracking-widest">Venezia</span>
+                    </div>
+                </div>
+
+
             </div>
         </div>
     </section>
 
+<!-- ==================================================== comment out this block? -->
+    <!-- 攝影師簡介區塊 About Section -->
+    <section id="about" class="py-20 bg-brand-950 border-b border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- 簡介文字 -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-brand-accent text-sm font-semibold tracking-wider uppercase">
+                        <span class="w-8 h-[2px] bg-brand-accent"></span> About Me
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-slate-100 leading-snug">
+                        尋找大自然的靜謐光影與壯麗瞬間
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed font-light">
+                        多年來，我的腳步遍佈了英國高地、冰島極境以及歐洲的巍峨山脈。對我而言，攝影不僅僅是按下快門記錄景致，更是一場與大自然深度的對話。
+                    </p>
+                    <p class="text-slate-400 leading-relaxed font-light text-sm">
+                        每一幅作品的背後，都代表著在嚴寒晨曦中的等待、在陡峭山嶺間的步行，以及對光影變幻的無比熱情。我希望能透過我的鏡頭，將這份震撼與平靜帶入您的空間。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ====================================================================== -->
 
     <!-- 頁尾 Footer -->
     <footer id="contact" class="bg-brand-950 pt-16 pb-12 text-slate-400 border-t border-slate-900 text-sm">
@@ -421,7 +393,8 @@
             </button>
 
             <div class="relative max-h-full max-w-5xl flex items-center justify-center select-none">
-                <img id="lightbox-img" src="" alt="" class="max-h-[70vh] max-w-full object-contain rounded-md shadow-2xl">
+           <!-- <img id="lightbox-img" src="" alt="" class="max-h-[70vh] max-w-full object-contain rounded-md shadow-2xl"> (not sure here!!!) -->
+                <img id="lightbox-img" src="" alt="" class="max-h-[80vh] max-w-full object-contain rounded-md shadow-2xl">
                 <!-- 浮水印 overlay -->
                 <div class="absolute bottom-4 right-4 pointer-events-none text-white/40 text-xs font-serif tracking-widest bg-black/40 px-3 py-1 rounded backdrop-blur-sm">
                     ©2026 Steve Liu
@@ -436,39 +409,7 @@
         <!-- 燈箱底欄資訊 -->
         <div class="text-center max-w-2xl mx-auto z-10">
             <h4 id="lightbox-title" class="font-serif text-xl font-bold text-white"></h4>
-       <!-- <p id="lightbox-location" class="text-xs text-brand-accent mt-1"></p>
-       <p id="lightbox-exif" class="text-xs text-slate-400 mt-2 font-mono bg-slate-900/80 py-1.5 px-4 rounded-full inline-block border border-slate-800"></p> -->
-        </div>
-    </div>
-
-    <!-- 預約 Modal -->
-    <div id="booking-modal" class="fixed inset-0 z-50 bg-black/80 hidden items-center justify-center p-4">
-        <div class="bg-brand-900 border border-slate-800 rounded-2xl p-6 sm:p-8 max-w-md w-full relative shadow-2xl">
-            <button onclick="closeBookingModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
-                <i class="fa-solid fa-xmark text-xl"></i>
-            </button>
-            <h3 class="text-2xl font-serif font-bold text-white mb-1">預約課程與導覽</h3>
-            <p id="modal-course-name" class="text-xs text-brand-accent font-medium mb-6"></p>
-            
-            <form onsubmit="handleBookingSubmit(event)" class="space-y-4">
-                <div>
-                    <label class="block text-xs font-medium text-slate-300 mb-1">您的姓名 Name</label>
-                    <input type="text" required class="w-full px-3 py-2 bg-brand-950 border border-slate-700 rounded text-slate-100 text-sm focus:outline-none focus:border-brand-accent">
-                </div>
-                <div>
-                    <label class="block text-xs font-medium text-slate-300 mb-1">Email 信箱</label>
-                    <input type="email" required class="w-full px-3 py-2 bg-brand-950 border border-slate-700 rounded text-slate-100 text-sm focus:outline-none focus:border-brand-accent">
-                </div>
-                <div>
-                    <label class="block text-xs font-medium text-slate-300 mb-1">預計報名日期 Preferred Date</label>
-                    <input type="date" required class="w-full px-3 py-2 bg-brand-950 border border-slate-700 rounded text-slate-100 text-sm focus:outline-none focus:border-brand-accent">
-                </div>
-                <div>
-                    <label class="block text-xs font-medium text-slate-300 mb-1">備註說明與需求 Message</label>
-                    <textarea rows="3" class="w-full px-3 py-2 bg-brand-950 border border-slate-700 rounded text-slate-100 text-sm focus:outline-none focus:border-brand-accent"></textarea>
-                </div>
-                <button type="submit" class="w-full py-3 bg-brand-accent hover:bg-amber-400 text-slate-950 font-semibold rounded text-sm transition">送出預約申請</button>
-            </form>
+            <p id="lightbox-location" class="text-xs text-brand-accent mt-1"></p>
         </div>
     </div>
 
@@ -477,47 +418,40 @@
         // 作品集資料
         const galleryItems = [
             {
-                src: "https://sklphoto.github.io/collection/images/DLM1088D.jpg?q=80&w=1200&auto=format&fit=crop",
-           title: "Scala Contarini del Bovolo",
-                location: "Venezia",
-           <!-- exif: "Canon EOS R5 | 24mm | f/11 | 1/4s | ISO 100" -->
+                src: "https://sklphoto.github.io/collection/images/italy/DLM1088D.jpg?q=80&w=1200&auto=format&fit=crop",
+            //  title: "Scala Contarini del Bovolo",
+            //  location: "Venezia",
             },
             {
-                src: "https://sklphoto.github.io/collection/images/DLM1095D.jpg?q=80&w=1200&auto=format&fit=crop",
-           title: "Canel",
-                location: "Venezia",
-           <!-- exif: "Sony A7R IV | 16mm | f/16 | 2.5s | ISO 50" -->
+                src: "https://sklphoto.github.io/collection/images/italy/DLM1095D.jpg?q=80&w=1200&auto=format&fit=crop",
+            //  title: "Canal",
+            //  location: "Venezia",
             },
             {
-                src: "https://sklphoto.github.io/collection/images/DLM1113D.jpg?q=80&w=1200&auto=format&fit=crop",
-           title: "Canel",
-                location: "Venezia",
-           <!-- exif: "Nikon Z9 | 14mm | f/2.8 | 6s | ISO 3200" -->
+                src: "https://sklphoto.github.io/collection/images/italy/DLM1113D.jpg?q=80&w=1200&auto=format&fit=crop",
+            //  title: "Canal",
+            //  location: "Venezia",
             },
             {
-                src: "https://sklphoto.github.io/collection/images/GER2102P.jpg?q=80&w=1200&auto=format&fit=crop",
-           title: "黑森林迷霧晨光",
-                location: "Strasbourg",
-           <!-- exif: "Canon EOS R5 | 70mm | f/8 | 1/15s | ISO 200" -->
+                src: "https://sklphoto.github.io/collection/images/germany/GER2102P.jpg?q=80&w=1200&auto=format&fit=crop",
+            //  title: "黑森林迷霧晨光",
+            //  location: "Strasbourg",
             },
             {
-                src: "https://sklphoto.github.io/collection/images/GER2120.jpg?q=80&w=1200&auto=format&fit=crop",
-           title: "多洛米蒂白雲石山脈",
-                location: "Strasbourg",
-           <!-- exif: "Fujifilm GFX 100S | 35mm | f/11 | 1/8s | ISO 100" -->
+                src: "https://sklphoto.github.io/collection/images/germany/GER2120.jpg?q=80&w=1200&auto=format&fit=crop",
+            //  title: "多洛米蒂白雲石山脈",
+            //  location: "Strasbourg",
             },
             {
-                src: "https://sklphoto.github.io/collection/images/GER2129.jpg?q=80&w=1200&auto=format&fit=crop",
-           title: "阿爾卑斯高山倒影湖",
-                location: "Strasbourg",
-           <!-- exif: "Sony A7R IV | 24mm | f/9 | 1/60s | ISO 100" -->
+                src: "https://sklphoto.github.io/collection/images/germany/GER2129.jpg?q=80&w=1200&auto=format&fit=crop",
+            //  title: "阿爾卑斯高山倒影湖",
+            //  location: "Strasbourg",
             },
             {
-                src: "https://sklphoto.github.io/collection/images/GER2135P.jpg?q=80&w=1200&auto=format&fit=crop",
-           title: "多洛米蒂白雲石山脈",
-                location: "Strasbourg",
-           <!-- exif: "Fujifilm GFX 100S | 35mm | f/11 | 1/8s | ISO 100" -->
-            },
+                src: "https://sklphoto.github.io/collection/images/germany/GER2135P.jpg?q=80&w=1200&auto=format&fit=crop",
+            //  title: "多洛米蒂白雲石山脈",
+            //  location: "Strasbourg",
+            }
         ];
 
         let currentIndex = 0;
@@ -570,9 +504,8 @@
         function updateLightbox() {
             const item = galleryItems[currentIndex];
             document.getElementById('lightbox-img').src = item.src;
-            document.getElementById('lightbox-title').innerText = item.title;
-            document.getElementById('lightbox-location').innerText = item.location;
-       <!-- document.getElementById('lightbox-exif').innerText = item.exif; -->
+         // document.getElementById('lightbox-title').innerText = item.title;
+         // document.getElementById('lightbox-location').innerText = item.location;
             document.getElementById('lightbox-counter').innerText = `${currentIndex + 1} / ${galleryItems.length}`;
         }
 
@@ -595,33 +528,6 @@
                 if (e.key === 'ArrowRight') nextImage();
             }
         });
-
-        // 報名 Modal 邏輯
-        function openBookingModal(courseName) {
-            document.getElementById('modal-course-name').innerText = `選擇課程：${courseName}`;
-            const modal = document.getElementById('booking-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeBookingModal() {
-            const modal = document.getElementById('booking-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function handleBookingSubmit(e) {
-            e.preventDefault();
-            alert('感謝您的預約申請！我們將會在 24 小時內與您聯繫發送確認事項與行程細節。');
-            closeBookingModal();
-        }
-
-        // 電子報訂閱處理
-        function handleSubscribe(e) {
-            e.preventDefault();
-            document.getElementById('subscribe-msg').classList.remove('hidden');
-            e.target.reset();
-        }
     </script>
 </body>
 </html>
